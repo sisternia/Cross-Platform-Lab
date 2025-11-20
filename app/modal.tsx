@@ -5,7 +5,7 @@ export default function ModalScreen() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>This is a modal</Text>
-      <Link href="/magic8ball" style={styles.link}>
+      <Link href="/xylophone" style={styles.link}>
         <Text>Go back</Text>
       </Link>
     </View>
