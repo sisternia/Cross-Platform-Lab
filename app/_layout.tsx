@@ -10,8 +10,8 @@ export default function RootLayout() {
 
   return (
     <ThemeProvider value={colorScheme === "dark" ? DarkTheme : DefaultTheme}>
-      <Stack initialRouteName="rich">
-        <Stack.Screen name="rich" options={{ headerShown: false }} />
+      <Stack initialRouteName="micard">
+        <Stack.Screen name="micard" options={{ headerShown: false }} />
       </Stack>
       <StatusBar style="auto" />
     </ThemeProvider>
