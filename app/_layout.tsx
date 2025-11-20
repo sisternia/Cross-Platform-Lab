@@ -7,8 +7,8 @@ export default function RootLayout() {
   const colorScheme = useColorScheme();
   return (
     <ThemeProvider value={colorScheme === "dark" ? DarkTheme : DefaultTheme}>
-      <Stack initialRouteName="quizzler">
-        <Stack.Screen name="quizzler" options={{ headerShown: false }} />
+      <Stack initialRouteName="destini">
+        <Stack.Screen name="destini" options={{ headerShown: false }} />
       </Stack>
       <StatusBar style="auto" />
     </ThemeProvider>
