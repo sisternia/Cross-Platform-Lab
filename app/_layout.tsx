@@ -8,8 +8,8 @@ export default function RootLayout() {
 
   return (
     <ThemeProvider value={theme === "dark" ? DarkTheme : DefaultTheme}>
-      <Stack initialRouteName="bmicalculator">
-        <Stack.Screen name="bmicalculator" options={{ headerShown: false }} />
+      <Stack initialRouteName="clima">
+        <Stack.Screen name="clima" options={{ headerShown: false }} />
       </Stack>
       <StatusBar style="auto" />
     </ThemeProvider>
